@@ -1,0 +1,4 @@
+interface:
+  display_name: "BuddyTG CLI"
+  short_description: "Operate Telegram safely from the local CLI"
+  default_prompt: "Use $buddytg to safely send or download one Telegram file with exact peer confirmation."

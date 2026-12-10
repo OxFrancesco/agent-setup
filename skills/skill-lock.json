@@ -1,0 +1,1050 @@
+{
+  "version": 3,
+  "skills": {
+    "swiftui-expert-skill": {
+      "source": "avdlee/swiftui-agent-skill",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/avdlee/swiftui-agent-skill.git",
+      "skillPath": "swiftui-expert-skill/SKILL.md",
+      "skillFolderHash": "813404b84a2b3de4f920be8671971bcb014d82ef",
+      "pluginName": "swiftui-expert",
+      "installedAt": "2026-07-15T08:03:40.850Z",
+      "updatedAt": "2026-07-15T08:03:40.850Z"
+    },
+    "thermo-nuclear-code-quality-review": {
+      "source": "cursor/plugins",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/cursor/plugins.git",
+      "skillPath": "cursor-team-kit/skills/thermo-nuclear-code-quality-review/SKILL.md",
+      "skillFolderHash": "d9c8935dd560b3b6f5941247d04a1843f8c7cc35",
+      "installedAt": "2026-07-15T12:15:32.902Z",
+      "updatedAt": "2026-07-15T12:15:32.902Z"
+    },
+    "ask-matt": {
+      "source": "mattpocock/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mattpocock/skills.git",
+      "skillPath": "skills/engineering/ask-matt/SKILL.md",
+      "skillFolderHash": "c9c83b11b1a0c91c555ed6ade5ba67f6d6b103d4",
+      "installedAt": "2026-07-16T07:41:08.130Z",
+      "updatedAt": "2026-08-07T10:43:20.397Z"
+    },
+    "code-review": {
+      "source": "mattpocock/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mattpocock/skills.git",
+      "skillPath": "skills/engineering/code-review/SKILL.md",
+      "skillFolderHash": "7a2057dcc514dc024d4e6bf8ad78021b97f229ae",
+      "installedAt": "2026-07-16T07:41:08.132Z",
+      "updatedAt": "2026-08-07T10:43:22.070Z"
+    },
+    "codebase-design": {
+      "source": "mattpocock/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mattpocock/skills.git",
+      "skillPath": "skills/engineering/codebase-design/SKILL.md",
+      "skillFolderHash": "20b7cd1dd1fe5b0bd37ba72649f3a29375574b5b",
+      "installedAt": "2026-07-16T07:41:08.133Z",
+      "updatedAt": "2026-08-07T10:43:23.704Z"
+    },
+    "diagnosing-bugs": {
+      "source": "mattpocock/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mattpocock/skills.git",
+      "skillPath": "skills/engineering/diagnosing-bugs/SKILL.md",
+      "skillFolderHash": "463c81def888fefa77b894837d301d9ed70e0994",
+      "installedAt": "2026-07-16T07:41:08.133Z",
+      "updatedAt": "2026-08-07T10:43:25.958Z"
+    },
+    "domain-modeling": {
+      "source": "mattpocock/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mattpocock/skills.git",
+      "skillPath": "skills/engineering/domain-modeling/SKILL.md",
+      "skillFolderHash": "959e63161ff78b4b1cd553b2c0e09e0c68418e5f",
+      "pluginName": "mattpocock-skills",
+      "installedAt": "2026-07-16T07:41:08.134Z",
+      "updatedAt": "2026-07-16T07:41:08.134Z"
+    },
+    "grill-me": {
+      "source": "mattpocock/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mattpocock/skills.git",
+      "skillPath": "skills/productivity/grill-me/SKILL.md",
+      "skillFolderHash": "c817f6f36acd483294144694a935a76d3e3eb101",
+      "pluginName": "mattpocock-skills",
+      "installedAt": "2026-07-16T07:41:08.135Z",
+      "updatedAt": "2026-07-16T07:41:08.135Z"
+    },
+    "grill-with-docs": {
+      "source": "mattpocock/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mattpocock/skills.git",
+      "skillPath": "skills/engineering/grill-with-docs/SKILL.md",
+      "skillFolderHash": "5fdcdeedf2d0c73b3ecb1da0a464dd885590f8d6",
+      "pluginName": "mattpocock-skills",
+      "installedAt": "2026-07-16T07:41:08.135Z",
+      "updatedAt": "2026-07-16T07:41:08.135Z"
+    },
+    "grilling": {
+      "source": "mattpocock/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mattpocock/skills.git",
+      "skillPath": "skills/productivity/grilling/SKILL.md",
+      "skillFolderHash": "fd99bcbb818f7ef766b83656fb5fac0b58e223ad",
+      "installedAt": "2026-07-16T07:41:08.136Z",
+      "updatedAt": "2026-08-07T10:43:27.672Z"
+    },
+    "handoff": {
+      "source": "mattpocock/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mattpocock/skills.git",
+      "skillPath": "skills/productivity/handoff/SKILL.md",
+      "skillFolderHash": "184d485ae68a2132893a94239b2b85d253e6152b",
+      "pluginName": "mattpocock-skills",
+      "installedAt": "2026-07-16T07:41:08.136Z",
+      "updatedAt": "2026-07-16T07:41:08.136Z"
+    },
+    "implement": {
+      "source": "mattpocock/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mattpocock/skills.git",
+      "skillPath": "skills/engineering/implement/SKILL.md",
+      "skillFolderHash": "f07d230f645fc9ac390cf13a450bbff12ad791a3",
+      "pluginName": "mattpocock-skills",
+      "installedAt": "2026-07-16T07:41:08.137Z",
+      "updatedAt": "2026-07-16T07:41:08.137Z"
+    },
+    "improve-codebase-architecture": {
+      "source": "mattpocock/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mattpocock/skills.git",
+      "skillPath": "skills/engineering/improve-codebase-architecture/SKILL.md",
+      "skillFolderHash": "6a971d1f5b109ac817e18c0f0419c2a32d60f26a",
+      "installedAt": "2026-07-16T07:41:08.137Z",
+      "updatedAt": "2026-08-07T10:43:29.364Z"
+    },
+    "prototype": {
+      "source": "emilkowalski/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/emilkowalski/skills.git",
+      "skillPath": "skills/prototype/SKILL.md",
+      "skillFolderHash": "34cd3a303aef0a975fcce3ac906d6b293e600399",
+      "installedAt": "2026-07-16T07:41:08.138Z",
+      "updatedAt": "2026-10-09T17:06:53.044Z"
+    },
+    "research": {
+      "source": "mattpocock/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mattpocock/skills.git",
+      "skillPath": "skills/engineering/research/SKILL.md",
+      "skillFolderHash": "972a34cd8128b7952b7eb279b06715862db906a7",
+      "pluginName": "mattpocock-skills",
+      "installedAt": "2026-07-16T07:41:08.138Z",
+      "updatedAt": "2026-07-16T07:41:08.138Z"
+    },
+    "resolving-merge-conflicts": {
+      "source": "mattpocock/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mattpocock/skills.git",
+      "skillPath": "skills/engineering/resolving-merge-conflicts/SKILL.md",
+      "skillFolderHash": "6aa1ed0b40fac0ebea5c0cf6f2addf82c99b6323",
+      "pluginName": "mattpocock-skills",
+      "installedAt": "2026-07-16T07:41:08.139Z",
+      "updatedAt": "2026-07-16T07:41:08.139Z"
+    },
+    "setup-matt-pocock-skills": {
+      "source": "mattpocock/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mattpocock/skills.git",
+      "skillPath": "skills/engineering/setup-matt-pocock-skills/SKILL.md",
+      "skillFolderHash": "abf20c04a4aa8a37ff20aa7286f28857150f8b8d",
+      "installedAt": "2026-07-16T07:41:08.139Z",
+      "updatedAt": "2026-08-07T10:43:32.714Z"
+    },
+    "tdd": {
+      "source": "mattpocock/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mattpocock/skills.git",
+      "skillPath": "skills/engineering/tdd/SKILL.md",
+      "skillFolderHash": "423f3cc2bccf3b0ed426fb35eeb4b38d9188a343",
+      "installedAt": "2026-07-16T07:41:08.140Z",
+      "updatedAt": "2026-08-07T10:43:34.515Z"
+    },
+    "teach": {
+      "source": "mattpocock/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mattpocock/skills.git",
+      "skillPath": "skills/productivity/teach/SKILL.md",
+      "skillFolderHash": "15f8c86d39ef834e643d092733ca899b59049067",
+      "pluginName": "mattpocock-skills",
+      "installedAt": "2026-07-16T07:41:08.140Z",
+      "updatedAt": "2026-07-16T07:41:08.140Z"
+    },
+    "to-spec": {
+      "source": "mattpocock/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mattpocock/skills.git",
+      "skillPath": "skills/engineering/to-spec/SKILL.md",
+      "skillFolderHash": "dc32a36159f99c854cb470f371106cd38513a15f",
+      "installedAt": "2026-07-16T07:41:08.141Z",
+      "updatedAt": "2026-08-07T10:43:36.255Z"
+    },
+    "to-tickets": {
+      "source": "mattpocock/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mattpocock/skills.git",
+      "skillPath": "skills/engineering/to-tickets/SKILL.md",
+      "skillFolderHash": "80c1bedbdaa72a4abd524055013accb4fe0ea8c4",
+      "installedAt": "2026-07-16T07:41:08.142Z",
+      "updatedAt": "2026-08-07T10:43:38.010Z"
+    },
+    "triage": {
+      "source": "mattpocock/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mattpocock/skills.git",
+      "skillPath": "skills/engineering/triage/SKILL.md",
+      "skillFolderHash": "b20940845332f540e3f17b0cb32d45fd8c2298bf",
+      "installedAt": "2026-07-16T07:41:08.143Z",
+      "updatedAt": "2026-08-07T10:43:39.665Z"
+    },
+    "wayfinder": {
+      "source": "mattpocock/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mattpocock/skills.git",
+      "skillPath": "skills/engineering/wayfinder/SKILL.md",
+      "skillFolderHash": "48c3a8b0a9705d6310d37f7f9b53bcb2c55955c7",
+      "installedAt": "2026-07-16T07:41:08.144Z",
+      "updatedAt": "2026-08-07T10:43:41.299Z"
+    },
+    "writing-great-skills": {
+      "source": "mattpocock/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mattpocock/skills.git",
+      "skillPath": "skills/productivity/writing-great-skills/SKILL.md",
+      "skillFolderHash": "81d36946d48842f90358d8af54e3cdcc141f8e01",
+      "pluginName": "mattpocock-skills",
+      "installedAt": "2026-07-16T07:41:08.144Z",
+      "updatedAt": "2026-07-16T07:41:08.144Z"
+    },
+    "effect": {
+      "source": "kitlangton/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/kitlangton/skills.git",
+      "skillPath": "skills/effect/SKILL.md",
+      "skillFolderHash": "a4976836fda99e454154db1e5e9ab350d75473ef",
+      "installedAt": "2026-08-14T06:45:08.454Z",
+      "updatedAt": "2026-08-14T06:45:08.454Z"
+    },
+    "install-anti-slop": {
+      "source": "dmmulroy/anti-slop",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/dmmulroy/anti-slop.git",
+      "skillPath": "skills/install-anti-slop/SKILL.md",
+      "skillFolderHash": "97962dc9fad565ca7695bf57805d9d0138ce1def",
+      "installedAt": "2026-08-16T09:20:26.856Z",
+      "updatedAt": "2026-11-09T20:15:08.770Z"
+    },
+    "animate": {
+      "source": "emilkowalski/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/emilkowalski/skills.git",
+      "skillPath": "skills/animate/SKILL.md",
+      "skillFolderHash": "a92e36f28d741aee4ff77d1a001300d7e86e07fe",
+      "installedAt": "2026-08-20T14:02:17.765Z",
+      "updatedAt": "2026-10-09T17:06:53.039Z"
+    },
+    "animate-expo": {
+      "source": "emilkowalski/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/emilkowalski/skills.git",
+      "skillPath": "skills/animate-expo/SKILL.md",
+      "skillFolderHash": "6874701c790c7e74926ccd0a8716647a81424c85",
+      "installedAt": "2026-08-20T14:02:17.772Z",
+      "updatedAt": "2026-10-09T17:06:53.040Z"
+    },
+    "animation-vocabulary": {
+      "source": "emilkowalski/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/emilkowalski/skills.git",
+      "skillPath": "skills/animation-vocabulary/SKILL.md",
+      "skillFolderHash": "d49565744427887a1f719de1ceee04d941d4e681",
+      "installedAt": "2026-08-20T14:02:17.774Z",
+      "updatedAt": "2026-10-09T17:06:53.041Z"
+    },
+    "apple-design": {
+      "source": "emilkowalski/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/emilkowalski/skills.git",
+      "skillPath": "skills/apple-design/SKILL.md",
+      "skillFolderHash": "cd509ae729c86487d352e17a26651217a4c25711",
+      "installedAt": "2026-08-20T14:02:17.779Z",
+      "updatedAt": "2026-10-09T17:06:53.041Z"
+    },
+    "ask-sonner": {
+      "source": "emilkowalski/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/emilkowalski/skills.git",
+      "skillPath": "skills/ask-sonner/SKILL.md",
+      "skillFolderHash": "aeca3dba0eb0415fa5a310cd6823b824fe60323d",
+      "installedAt": "2026-08-20T14:02:17.784Z",
+      "updatedAt": "2026-10-09T17:06:53.042Z"
+    },
+    "emil-design-eng": {
+      "source": "emilkowalski/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/emilkowalski/skills.git",
+      "skillPath": "skills/emil-design-eng/SKILL.md",
+      "skillFolderHash": "db7a20dc1d8ad26a0307dcb45ebc79fc372f5c69",
+      "installedAt": "2026-08-20T14:02:17.785Z",
+      "updatedAt": "2026-10-09T17:06:53.043Z"
+    },
+    "find-animation-opportunities": {
+      "source": "emilkowalski/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/emilkowalski/skills.git",
+      "skillPath": "skills/find-animation-opportunities/SKILL.md",
+      "skillFolderHash": "e6443880f38e33cf78e5d678471eed35e8566763",
+      "installedAt": "2026-08-20T14:02:17.786Z",
+      "updatedAt": "2026-10-09T17:06:53.043Z"
+    },
+    "improve-animations": {
+      "source": "emilkowalski/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/emilkowalski/skills.git",
+      "skillPath": "skills/improve-animations/SKILL.md",
+      "skillFolderHash": "cf1f7aabac34c08f2cf833f039fa99af2f415183",
+      "installedAt": "2026-08-20T14:02:17.787Z",
+      "updatedAt": "2026-10-09T17:06:53.043Z"
+    },
+    "pick-ui-library": {
+      "source": "emilkowalski/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/emilkowalski/skills.git",
+      "skillPath": "skills/pick-ui-library/SKILL.md",
+      "skillFolderHash": "370e19776f0aa2403a2edeed78266bd6a5d78036",
+      "installedAt": "2026-08-20T14:02:17.788Z",
+      "updatedAt": "2026-10-09T17:06:53.044Z"
+    },
+    "review-animations": {
+      "source": "emilkowalski/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/emilkowalski/skills.git",
+      "skillPath": "skills/review-animations/SKILL.md",
+      "skillFolderHash": "0e0d3cb3e07ca307fe946ccaf57f6c82eb75124a",
+      "installedAt": "2026-08-20T14:02:17.790Z",
+      "updatedAt": "2026-10-09T17:06:53.045Z"
+    },
+    "vgpu": {
+      "source": "vercel-labs/vgpu",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/vercel-labs/vgpu.git",
+      "skillPath": "skills/vgpu/SKILL.md",
+      "skillFolderHash": "126cb425fde8017bd58dda457f43fa3cc5d2efcf",
+      "installedAt": "2026-08-28T11:14:22.698Z",
+      "updatedAt": "2026-08-28T11:14:22.698Z"
+    },
+    "security-audit": {
+      "source": "cloudflare/security-audit-skill",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/cloudflare/security-audit-skill.git",
+      "skillPath": "skills/security-audit/SKILL.md",
+      "skillFolderHash": "ccbc33ed119b28c3ef7b44a7e2081ab191ad63af",
+      "installedAt": "2026-09-15T09:56:47.346Z",
+      "updatedAt": "2026-09-15T09:56:47.346Z"
+    },
+    "typesafe-ai": {
+      "source": "typesafe-ai/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/typesafe-ai/skills.git",
+      "skillPath": "skills/typesafe-ai/SKILL.md",
+      "skillFolderHash": "678c375b883794bf4292715a43acbba5c84681aa",
+      "installedAt": "2026-09-19T13:23:20.215Z",
+      "updatedAt": "2026-09-19T13:23:20.215Z"
+    },
+    "break-ui": {
+      "source": "emilkowalski/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/emilkowalski/skills.git",
+      "skillPath": "skills/break-ui/SKILL.md",
+      "skillFolderHash": "f2a3441d4cf14df060ee363e155502a4818b5f8d",
+      "installedAt": "2026-10-09T17:06:53.042Z",
+      "updatedAt": "2026-10-09T17:06:53.042Z"
+    },
+    "mobile-native": {
+      "source": "emilkowalski/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/emilkowalski/skills.git",
+      "skillPath": "skills/mobile-native/SKILL.md",
+      "skillFolderHash": "fdad6e6e91d8bbfda7164c7027269a8389dbadcd",
+      "installedAt": "2026-10-09T17:06:53.044Z",
+      "updatedAt": "2026-10-09T17:06:53.044Z"
+    },
+    "write-swift": {
+      "source": "emilkowalski/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/emilkowalski/skills.git",
+      "skillPath": "skills/write-swift/SKILL.md",
+      "skillFolderHash": "bdefda3891d347b8a183bdc727e4a1de2be3c82b",
+      "installedAt": "2026-10-09T17:06:53.045Z",
+      "updatedAt": "2026-10-09T17:06:53.045Z"
+    },
+    "create-verification-skill": {
+      "source": "tester-army/e2e",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/tester-army/e2e.git",
+      "skillPath": "skills/create-verification-skill/SKILL.md",
+      "skillFolderHash": "42e202fa532f9935f89080614435e5c412ee3c3a",
+      "installedAt": "2026-10-13T16:42:38.177Z",
+      "updatedAt": "2026-10-14T11:37:51.972Z"
+    },
+    "firecrawl": {
+      "source": "firecrawl/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/firecrawl/skills.git",
+      "skillPath": "core/firecrawl/SKILL.md",
+      "skillFolderHash": "cd60c06bb7e05536c995790b7f130feaddc1a274",
+      "installedAt": "2026-10-21T08:03:17.076Z",
+      "updatedAt": "2026-10-21T08:03:17.076Z"
+    },
+    "firecrawl-agent": {
+      "source": "firecrawl/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/firecrawl/skills.git",
+      "skillPath": "core/firecrawl-agent/SKILL.md",
+      "skillFolderHash": "e7ec03456c628d66c281a4b77a06669e3b4fe928",
+      "installedAt": "2026-10-21T08:03:17.076Z",
+      "updatedAt": "2026-10-21T08:03:17.076Z"
+    },
+    "firecrawl-alexandria": {
+      "source": "firecrawl/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/firecrawl/skills.git",
+      "skillPath": "core/firecrawl-alexandria/SKILL.md",
+      "skillFolderHash": "d362ba82b118466c50d115a80ef25d2a41b4dc89",
+      "installedAt": "2026-10-21T08:03:17.076Z",
+      "updatedAt": "2026-10-21T08:03:17.076Z"
+    },
+    "firecrawl-crawl": {
+      "source": "firecrawl/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/firecrawl/skills.git",
+      "skillPath": "core/firecrawl-crawl/SKILL.md",
+      "skillFolderHash": "1e71697f21b126821af836403992c5afcfc3804a",
+      "installedAt": "2026-10-21T08:03:17.076Z",
+      "updatedAt": "2026-10-21T08:03:17.076Z"
+    },
+    "firecrawl-developer-index": {
+      "source": "firecrawl/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/firecrawl/skills.git",
+      "skillPath": "core/firecrawl-developer-index/SKILL.md",
+      "skillFolderHash": "eca4d589ee342b042809a9887b9c6fa80044d4ae",
+      "installedAt": "2026-10-21T08:03:17.076Z",
+      "updatedAt": "2026-10-21T08:03:17.076Z"
+    },
+    "firecrawl-download": {
+      "source": "firecrawl/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/firecrawl/skills.git",
+      "skillPath": "core/firecrawl-download/SKILL.md",
+      "skillFolderHash": "c382723b8da6bd8067ef2659176770deb4564c90",
+      "installedAt": "2026-10-21T08:03:17.076Z",
+      "updatedAt": "2026-10-21T08:03:17.076Z"
+    },
+    "firecrawl-interact": {
+      "source": "firecrawl/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/firecrawl/skills.git",
+      "skillPath": "core/firecrawl-interact/SKILL.md",
+      "skillFolderHash": "55a4727b9560a5da29c4ebd4cd8739080343a3b2",
+      "installedAt": "2026-10-21T08:03:17.076Z",
+      "updatedAt": "2026-10-21T08:03:17.076Z"
+    },
+    "firecrawl-map": {
+      "source": "firecrawl/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/firecrawl/skills.git",
+      "skillPath": "core/firecrawl-map/SKILL.md",
+      "skillFolderHash": "19930c256ae617c090f64881693b493fc1648d77",
+      "installedAt": "2026-10-21T08:03:17.076Z",
+      "updatedAt": "2026-10-21T08:03:17.076Z"
+    },
+    "firecrawl-monitor": {
+      "source": "firecrawl/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/firecrawl/skills.git",
+      "skillPath": "core/firecrawl-monitor/SKILL.md",
+      "skillFolderHash": "92795ee5eda262ea013bda853fbf065d4425fca3",
+      "installedAt": "2026-10-21T08:03:17.076Z",
+      "updatedAt": "2026-10-21T08:03:17.076Z"
+    },
+    "firecrawl-parse": {
+      "source": "firecrawl/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/firecrawl/skills.git",
+      "skillPath": "core/firecrawl-parse/SKILL.md",
+      "skillFolderHash": "ac805f07d8d9fb611dd62fc4b30ccebd7998894f",
+      "installedAt": "2026-10-21T08:03:17.076Z",
+      "updatedAt": "2026-10-21T08:03:17.076Z"
+    },
+    "firecrawl-research-index": {
+      "source": "firecrawl/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/firecrawl/skills.git",
+      "skillPath": "core/firecrawl-research-index/SKILL.md",
+      "skillFolderHash": "3ab735c91e2fa693c14232ced2a83f5cd4e0aa20",
+      "installedAt": "2026-10-21T08:03:17.076Z",
+      "updatedAt": "2026-10-21T08:03:17.076Z"
+    },
+    "firecrawl-scrape": {
+      "source": "firecrawl/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/firecrawl/skills.git",
+      "skillPath": "core/firecrawl-scrape/SKILL.md",
+      "skillFolderHash": "26535ab3fca53eb4a51612e87379dd4fcd12f003",
+      "installedAt": "2026-10-21T08:03:17.076Z",
+      "updatedAt": "2026-10-21T08:03:17.076Z"
+    },
+    "firecrawl-search": {
+      "source": "firecrawl/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/firecrawl/skills.git",
+      "skillPath": "core/firecrawl-search/SKILL.md",
+      "skillFolderHash": "6d7ad4604be9a2b5668d784e108e265340354043",
+      "installedAt": "2026-10-21T08:03:17.076Z",
+      "updatedAt": "2026-10-21T08:03:17.076Z"
+    },
+    "firecrawl-business-contacts": {
+      "source": "firecrawl/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/firecrawl/skills.git",
+      "skillPath": "workflows/firecrawl-business-contacts/SKILL.md",
+      "skillFolderHash": "26e1f06902cbbfcd618acd0c19f247225e093cc7",
+      "installedAt": "2026-10-21T08:03:18.188Z",
+      "updatedAt": "2026-10-21T08:03:18.188Z"
+    },
+    "firecrawl-company-directories": {
+      "source": "firecrawl/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/firecrawl/skills.git",
+      "skillPath": "workflows/firecrawl-company-directories/SKILL.md",
+      "skillFolderHash": "c37b4f54ba1990e66a8cde656940c8174f2324e9",
+      "installedAt": "2026-10-21T08:03:18.188Z",
+      "updatedAt": "2026-10-21T08:03:18.188Z"
+    },
+    "firecrawl-competitive-intel": {
+      "source": "firecrawl/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/firecrawl/skills.git",
+      "skillPath": "workflows/firecrawl-competitive-intel/SKILL.md",
+      "skillFolderHash": "621cf8bfc72aa294a8cab334652a7b4bab6f9797",
+      "installedAt": "2026-10-21T08:03:18.188Z",
+      "updatedAt": "2026-10-21T08:03:18.188Z"
+    },
+    "firecrawl-dashboard-reporting": {
+      "source": "firecrawl/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/firecrawl/skills.git",
+      "skillPath": "workflows/firecrawl-dashboard-reporting/SKILL.md",
+      "skillFolderHash": "3f9578025df4dc14c9c1b8e58eed9850679434b4",
+      "installedAt": "2026-10-21T08:03:18.188Z",
+      "updatedAt": "2026-10-21T08:03:18.188Z"
+    },
+    "firecrawl-deep-research": {
+      "source": "firecrawl/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/firecrawl/skills.git",
+      "skillPath": "workflows/firecrawl-deep-research/SKILL.md",
+      "skillFolderHash": "c36ab693dde6e4a7ad6d1fdf517425fa0312cadb",
+      "installedAt": "2026-10-21T08:03:18.188Z",
+      "updatedAt": "2026-10-21T08:03:18.188Z"
+    },
+    "firecrawl-demo-walkthrough": {
+      "source": "firecrawl/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/firecrawl/skills.git",
+      "skillPath": "workflows/firecrawl-demo-walkthrough/SKILL.md",
+      "skillFolderHash": "590a69155c6e905c964d9b7d9f7fb55935331fb5",
+      "installedAt": "2026-10-21T08:03:18.188Z",
+      "updatedAt": "2026-10-21T08:03:18.188Z"
+    },
+    "firecrawl-fantasy-sports": {
+      "source": "firecrawl/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/firecrawl/skills.git",
+      "skillPath": "workflows/firecrawl-fantasy-sports/SKILL.md",
+      "skillFolderHash": "c8581f7cb639fbb1468f763ec1017ff1d48a7f60",
+      "installedAt": "2026-10-21T08:03:18.188Z",
+      "updatedAt": "2026-10-21T08:03:18.188Z"
+    },
+    "firecrawl-job-postings": {
+      "source": "firecrawl/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/firecrawl/skills.git",
+      "skillPath": "workflows/firecrawl-job-postings/SKILL.md",
+      "skillFolderHash": "28da06614d692c27ba0c01f3d7550967732a2890",
+      "installedAt": "2026-10-21T08:03:18.188Z",
+      "updatedAt": "2026-10-21T08:03:18.188Z"
+    },
+    "firecrawl-knowledge-base": {
+      "source": "firecrawl/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/firecrawl/skills.git",
+      "skillPath": "workflows/firecrawl-knowledge-base/SKILL.md",
+      "skillFolderHash": "1f01565aef29a2de4786291008e071137809f25c",
+      "installedAt": "2026-10-21T08:03:18.188Z",
+      "updatedAt": "2026-10-21T08:03:18.188Z"
+    },
+    "firecrawl-knowledge-ingest": {
+      "source": "firecrawl/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/firecrawl/skills.git",
+      "skillPath": "workflows/firecrawl-knowledge-ingest/SKILL.md",
+      "skillFolderHash": "14ff51e00d6e0a0012bcc82107ebefe634441c95",
+      "installedAt": "2026-10-21T08:03:18.188Z",
+      "updatedAt": "2026-10-21T08:03:18.188Z"
+    },
+    "firecrawl-lead-gen": {
+      "source": "firecrawl/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/firecrawl/skills.git",
+      "skillPath": "workflows/firecrawl-lead-gen/SKILL.md",
+      "skillFolderHash": "70b7a8e0c079682ed15c1d539a0d54f28105ae44",
+      "installedAt": "2026-10-21T08:03:18.188Z",
+      "updatedAt": "2026-10-21T08:03:18.188Z"
+    },
+    "firecrawl-lead-research": {
+      "source": "firecrawl/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/firecrawl/skills.git",
+      "skillPath": "workflows/firecrawl-lead-research/SKILL.md",
+      "skillFolderHash": "432f7603abf466e416b3f5fd150bdb8b32d40c1b",
+      "installedAt": "2026-10-21T08:03:18.188Z",
+      "updatedAt": "2026-10-21T08:03:18.188Z"
+    },
+    "firecrawl-market-research": {
+      "source": "firecrawl/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/firecrawl/skills.git",
+      "skillPath": "workflows/firecrawl-market-research/SKILL.md",
+      "skillFolderHash": "cfa64b4c5f64511a2c83eac1b458d9a3fa352afd",
+      "installedAt": "2026-10-21T08:03:18.188Z",
+      "updatedAt": "2026-10-21T08:03:18.188Z"
+    },
+    "firecrawl-qa": {
+      "source": "firecrawl/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/firecrawl/skills.git",
+      "skillPath": "workflows/firecrawl-qa/SKILL.md",
+      "skillFolderHash": "a452161578d082377dafaea2d9ebb84980d34958",
+      "installedAt": "2026-10-21T08:03:18.188Z",
+      "updatedAt": "2026-10-21T08:03:18.188Z"
+    },
+    "firecrawl-research-papers": {
+      "source": "firecrawl/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/firecrawl/skills.git",
+      "skillPath": "workflows/firecrawl-research-papers/SKILL.md",
+      "skillFolderHash": "e5eb417518493dd0f49763b36b6f34fafa7f84d9",
+      "installedAt": "2026-10-21T08:03:18.188Z",
+      "updatedAt": "2026-10-21T08:03:18.188Z"
+    },
+    "firecrawl-seo-audit": {
+      "source": "firecrawl/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/firecrawl/skills.git",
+      "skillPath": "workflows/firecrawl-seo-audit/SKILL.md",
+      "skillFolderHash": "cdfbaab8ee04f83f9008e68f0550f2a4e9430a91",
+      "installedAt": "2026-10-21T08:03:18.188Z",
+      "updatedAt": "2026-10-21T08:03:18.188Z"
+    },
+    "firecrawl-shop": {
+      "source": "firecrawl/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/firecrawl/skills.git",
+      "skillPath": "workflows/firecrawl-shop/SKILL.md",
+      "skillFolderHash": "5b3dda27276f69aa6aacaa403c845457cdf5ee38",
+      "installedAt": "2026-10-21T08:03:18.188Z",
+      "updatedAt": "2026-10-21T08:03:18.188Z"
+    },
+    "firecrawl-website-design-clone": {
+      "source": "firecrawl/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/firecrawl/skills.git",
+      "skillPath": "workflows/firecrawl-website-design-clone/SKILL.md",
+      "skillFolderHash": "3f2deedde669d6f5c08b977907c95c48ce6d0cf7",
+      "installedAt": "2026-10-21T08:03:18.188Z",
+      "updatedAt": "2026-10-21T08:03:18.188Z"
+    },
+    "firecrawl-workflows": {
+      "source": "firecrawl/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/firecrawl/skills.git",
+      "skillPath": "workflows/firecrawl-workflows/SKILL.md",
+      "skillFolderHash": "b2c46fb0c4bf9c9408d00f38c0fec76e8419643c",
+      "installedAt": "2026-10-21T08:03:18.188Z",
+      "updatedAt": "2026-10-21T08:03:18.188Z"
+    },
+    "learn-taste": {
+      "source": "emilkowalski/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/emilkowalski/skills.git",
+      "skillPath": "skills/learn-taste/SKILL.md",
+      "skillFolderHash": "d1ca79325f8e76d9577c100ca098a222dd1c3611",
+      "installedAt": "2026-11-13T16:02:00.936Z",
+      "updatedAt": "2026-11-13T16:02:00.936Z"
+    },
+    "convex": {
+      "source": "convex/agent-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/convex/agent-skills.git",
+      "commit": "b32286cad1672916953ece2692535f72013f55d2",
+      "skillPath": "skills/convex/SKILL.md",
+      "skillFolderHash": "ae0c79548965e2808addaf938c676879a9708982",
+      "installedAt": "2026-11-20T18:10:35.602Z",
+      "updatedAt": "2026-11-20T18:10:35.602Z"
+    },
+    "convex-verify": {
+      "source": "convex/agent-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/convex/agent-skills.git",
+      "commit": "b32286cad1672916953ece2692535f72013f55d2",
+      "skillPath": "skills/convex-verify/SKILL.md",
+      "skillFolderHash": "eef204d0a595e8ddf9ef8ab175b1eff0588ce7d2",
+      "installedAt": "2026-11-20T18:10:35.603Z",
+      "updatedAt": "2026-11-20T18:10:35.603Z"
+    },
+    "convex-test": {
+      "source": "convex/agent-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/convex/agent-skills.git",
+      "commit": "b32286cad1672916953ece2692535f72013f55d2",
+      "skillPath": "skills/convex-test/SKILL.md",
+      "skillFolderHash": "7ba9360fbfdf8ef5ee86bb5b1942b89b7d16967a",
+      "installedAt": "2026-11-20T18:10:35.603Z",
+      "updatedAt": "2026-11-20T18:10:35.603Z"
+    },
+    "convex-suggest": {
+      "source": "convex/agent-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/convex/agent-skills.git",
+      "commit": "b32286cad1672916953ece2692535f72013f55d2",
+      "skillPath": "skills/convex-suggest/SKILL.md",
+      "skillFolderHash": "188137e7b733eaa871b3b9859c56e7dee9d147e9",
+      "installedAt": "2026-11-20T18:10:35.603Z",
+      "updatedAt": "2026-11-20T18:10:35.603Z"
+    },
+    "convex-sentinel": {
+      "source": "convex/agent-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/convex/agent-skills.git",
+      "commit": "b32286cad1672916953ece2692535f72013f55d2",
+      "skillPath": "skills/convex-sentinel/SKILL.md",
+      "skillFolderHash": "d846e00f372cfd907f0994b3a19223cfa63dea6c",
+      "installedAt": "2026-11-20T18:10:35.603Z",
+      "updatedAt": "2026-11-20T18:10:35.603Z"
+    },
+    "convex-self-heal": {
+      "source": "convex/agent-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/convex/agent-skills.git",
+      "commit": "b32286cad1672916953ece2692535f72013f55d2",
+      "skillPath": "skills/convex-self-heal/SKILL.md",
+      "skillFolderHash": "c9d645236955080aff09070daec488cc9fd3b06f",
+      "installedAt": "2026-11-20T18:10:35.604Z",
+      "updatedAt": "2026-11-20T18:10:35.604Z"
+    },
+    "convex-seed": {
+      "source": "convex/agent-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/convex/agent-skills.git",
+      "commit": "b32286cad1672916953ece2692535f72013f55d2",
+      "skillPath": "skills/convex-seed/SKILL.md",
+      "skillFolderHash": "6c7c47b43155899a635c092a26b7a965de8bfec7",
+      "installedAt": "2026-11-20T18:10:35.604Z",
+      "updatedAt": "2026-11-20T18:10:35.604Z"
+    },
+    "convex-reviewer": {
+      "source": "convex/agent-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/convex/agent-skills.git",
+      "commit": "b32286cad1672916953ece2692535f72013f55d2",
+      "skillPath": "skills/convex-reviewer/SKILL.md",
+      "skillFolderHash": "80c8d47cfd2d8c6f73e1e61d70347c9199e6d0a6",
+      "installedAt": "2026-11-20T18:10:35.604Z",
+      "updatedAt": "2026-11-20T18:10:35.604Z"
+    },
+    "convex-quickstart": {
+      "source": "convex/agent-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/convex/agent-skills.git",
+      "commit": "b32286cad1672916953ece2692535f72013f55d2",
+      "skillPath": "skills/convex-quickstart/SKILL.md",
+      "skillFolderHash": "a671fd20f4c4e6ec54848007ebb039702df021ba",
+      "installedAt": "2026-11-20T18:10:35.604Z",
+      "updatedAt": "2026-11-20T18:10:35.604Z"
+    },
+    "convex-optimize": {
+      "source": "convex/agent-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/convex/agent-skills.git",
+      "commit": "b32286cad1672916953ece2692535f72013f55d2",
+      "skillPath": "skills/convex-optimize/SKILL.md",
+      "skillFolderHash": "72ab26f90f83a88918360e1ae35df1dd9b619450",
+      "installedAt": "2026-11-20T18:10:35.605Z",
+      "updatedAt": "2026-11-20T18:10:35.605Z"
+    },
+    "convex-monitor": {
+      "source": "convex/agent-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/convex/agent-skills.git",
+      "commit": "b32286cad1672916953ece2692535f72013f55d2",
+      "skillPath": "skills/convex-monitor/SKILL.md",
+      "skillFolderHash": "45db8c8abb1fc26f2419b915dc8c1a9206a74f2f",
+      "installedAt": "2026-11-20T18:10:35.605Z",
+      "updatedAt": "2026-11-20T18:10:35.605Z"
+    },
+    "convex-migrate": {
+      "source": "convex/agent-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/convex/agent-skills.git",
+      "commit": "b32286cad1672916953ece2692535f72013f55d2",
+      "skillPath": "skills/convex-migrate/SKILL.md",
+      "skillFolderHash": "aa25e416b79a6683ad2d0c250337161be84c2f37",
+      "installedAt": "2026-11-20T18:10:35.605Z",
+      "updatedAt": "2026-11-20T18:10:35.605Z"
+    },
+    "convex-migrate-rehearse": {
+      "source": "convex/agent-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/convex/agent-skills.git",
+      "commit": "b32286cad1672916953ece2692535f72013f55d2",
+      "skillPath": "skills/convex-migrate-rehearse/SKILL.md",
+      "skillFolderHash": "5c343f48f38ef6c31821ad6f4293f2f0efb0e272",
+      "installedAt": "2026-11-20T18:10:35.605Z",
+      "updatedAt": "2026-11-20T18:10:35.605Z"
+    },
+    "convex-launch-readiness": {
+      "source": "convex/agent-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/convex/agent-skills.git",
+      "commit": "b32286cad1672916953ece2692535f72013f55d2",
+      "skillPath": "skills/convex-launch-readiness/SKILL.md",
+      "skillFolderHash": "a9ee84067117335cb94bf4b49dd8ac41e7e86c1a",
+      "installedAt": "2026-11-20T18:10:35.605Z",
+      "updatedAt": "2026-11-20T18:10:35.605Z"
+    },
+    "convex-insights": {
+      "source": "convex/agent-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/convex/agent-skills.git",
+      "commit": "b32286cad1672916953ece2692535f72013f55d2",
+      "skillPath": "skills/convex-insights/SKILL.md",
+      "skillFolderHash": "08ff910362a426b9e84fe81fb423b5069c02b3a2",
+      "installedAt": "2026-11-20T18:10:35.606Z",
+      "updatedAt": "2026-11-20T18:10:35.606Z"
+    },
+    "convex-improve-convex-plugin": {
+      "source": "convex/agent-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/convex/agent-skills.git",
+      "commit": "b32286cad1672916953ece2692535f72013f55d2",
+      "skillPath": "skills/convex-improve-convex-plugin/SKILL.md",
+      "skillFolderHash": "2945571b41b004c5ea95fe6048143cc82a6cad27",
+      "installedAt": "2026-11-20T18:10:35.606Z",
+      "updatedAt": "2026-11-20T18:10:35.606Z"
+    },
+    "convex-explain-app": {
+      "source": "convex/agent-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/convex/agent-skills.git",
+      "commit": "b32286cad1672916953ece2692535f72013f55d2",
+      "skillPath": "skills/convex-explain-app/SKILL.md",
+      "skillFolderHash": "877a5de4a4d75c055708dddb99368dc49123ffeb",
+      "installedAt": "2026-11-20T18:10:35.606Z",
+      "updatedAt": "2026-11-20T18:10:35.606Z"
+    },
+    "convex-expert": {
+      "source": "convex/agent-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/convex/agent-skills.git",
+      "commit": "b32286cad1672916953ece2692535f72013f55d2",
+      "skillPath": "skills/convex-expert/SKILL.md",
+      "skillFolderHash": "83046631c27d490baec82cdd01fcb70b0b0f5dcf",
+      "installedAt": "2026-11-20T18:10:35.606Z",
+      "updatedAt": "2026-11-20T18:10:35.606Z"
+    },
+    "convex-env": {
+      "source": "convex/agent-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/convex/agent-skills.git",
+      "commit": "b32286cad1672916953ece2692535f72013f55d2",
+      "skillPath": "skills/convex-env/SKILL.md",
+      "skillFolderHash": "7766b32fc6e2c11e6e064e4a8975a56006a05d3a",
+      "installedAt": "2026-11-20T18:10:35.606Z",
+      "updatedAt": "2026-11-20T18:10:35.606Z"
+    },
+    "convex-domains": {
+      "source": "convex/agent-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/convex/agent-skills.git",
+      "commit": "b32286cad1672916953ece2692535f72013f55d2",
+      "skillPath": "skills/convex-domains/SKILL.md",
+      "skillFolderHash": "8cad06b3fd462786db2c06458648a6b733e091d0",
+      "installedAt": "2026-11-20T18:10:35.606Z",
+      "updatedAt": "2026-11-20T18:10:35.606Z"
+    },
+    "convex-docs": {
+      "source": "convex/agent-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/convex/agent-skills.git",
+      "commit": "b32286cad1672916953ece2692535f72013f55d2",
+      "skillPath": "skills/convex-docs/SKILL.md",
+      "skillFolderHash": "66af202f768643d8be7d48e5ff0af82e5350334f",
+      "installedAt": "2026-11-20T18:10:35.606Z",
+      "updatedAt": "2026-11-20T18:10:35.606Z"
+    },
+    "convex-design": {
+      "source": "convex/agent-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/convex/agent-skills.git",
+      "commit": "b32286cad1672916953ece2692535f72013f55d2",
+      "skillPath": "skills/convex-design/SKILL.md",
+      "skillFolderHash": "4282fa09da75a370d2944cd3e399f0f014c98bba",
+      "installedAt": "2026-11-20T18:10:35.606Z",
+      "updatedAt": "2026-11-20T18:10:35.606Z"
+    },
+    "convex-deploy-guard": {
+      "source": "convex/agent-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/convex/agent-skills.git",
+      "commit": "b32286cad1672916953ece2692535f72013f55d2",
+      "skillPath": "skills/convex-deploy-guard/SKILL.md",
+      "skillFolderHash": "a8ada06b0173e3b83410871fde2e5ac5da8254a5",
+      "installedAt": "2026-11-20T18:10:35.607Z",
+      "updatedAt": "2026-11-20T18:10:35.607Z"
+    },
+    "convex-crons": {
+      "source": "convex/agent-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/convex/agent-skills.git",
+      "commit": "b32286cad1672916953ece2692535f72013f55d2",
+      "skillPath": "skills/convex-crons/SKILL.md",
+      "skillFolderHash": "b64803023ee9329eeba86d13572910979e7736b4",
+      "installedAt": "2026-11-20T18:10:35.607Z",
+      "updatedAt": "2026-11-20T18:10:35.607Z"
+    },
+    "convex-create-component": {
+      "source": "convex/agent-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/convex/agent-skills.git",
+      "commit": "b32286cad1672916953ece2692535f72013f55d2",
+      "skillPath": "skills/convex-create-component/SKILL.md",
+      "skillFolderHash": "a25d8c74c6a487177f09b8cdc78e9cb4a0ed8887",
+      "installedAt": "2026-11-20T18:10:35.607Z",
+      "updatedAt": "2026-11-20T18:10:35.607Z"
+    },
+    "convex-cost": {
+      "source": "convex/agent-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/convex/agent-skills.git",
+      "commit": "b32286cad1672916953ece2692535f72013f55d2",
+      "skillPath": "skills/convex-cost/SKILL.md",
+      "skillFolderHash": "f3a9d41b07a4d1a2818998d667a58632d6acfcd3",
+      "installedAt": "2026-11-20T18:10:35.607Z",
+      "updatedAt": "2026-11-20T18:10:35.607Z"
+    },
+    "convex-billing": {
+      "source": "convex/agent-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/convex/agent-skills.git",
+      "commit": "b32286cad1672916953ece2692535f72013f55d2",
+      "skillPath": "skills/convex-billing/SKILL.md",
+      "skillFolderHash": "c48b2a620552ac80dfa1739c45353eab8c30ef65",
+      "installedAt": "2026-11-20T18:10:35.607Z",
+      "updatedAt": "2026-11-20T18:10:35.607Z"
+    },
+    "convex-backup": {
+      "source": "convex/agent-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/convex/agent-skills.git",
+      "commit": "b32286cad1672916953ece2692535f72013f55d2",
+      "skillPath": "skills/convex-backup/SKILL.md",
+      "skillFolderHash": "567ce499be90ddb544bb0b73029079f82c365caa",
+      "installedAt": "2026-11-20T18:10:35.607Z",
+      "updatedAt": "2026-11-20T18:10:35.607Z"
+    },
+    "convex-authz": {
+      "source": "convex/agent-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/convex/agent-skills.git",
+      "commit": "b32286cad1672916953ece2692535f72013f55d2",
+      "skillPath": "skills/convex-authz/SKILL.md",
+      "skillFolderHash": "e2e347aa04c1b9174d4f3199c74c1fc33989375a",
+      "installedAt": "2026-11-20T18:10:35.608Z",
+      "updatedAt": "2026-11-20T18:10:35.608Z"
+    },
+    "convex-auth": {
+      "source": "convex/agent-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/convex/agent-skills.git",
+      "commit": "b32286cad1672916953ece2692535f72013f55d2",
+      "skillPath": "skills/convex-auth/SKILL.md",
+      "skillFolderHash": "60ed72693b12fd3976503079886513b830010266",
+      "installedAt": "2026-11-20T18:10:35.608Z",
+      "updatedAt": "2026-11-20T18:10:35.608Z"
+    },
+    "convex-agent": {
+      "source": "convex/agent-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/convex/agent-skills.git",
+      "commit": "b32286cad1672916953ece2692535f72013f55d2",
+      "skillPath": "skills/convex-agent/SKILL.md",
+      "skillFolderHash": "0b3dace5eed665177367e2bf7d1d36a8490c94bd",
+      "installedAt": "2026-11-20T18:10:35.608Z",
+      "updatedAt": "2026-11-20T18:10:35.608Z"
+    },
+    "convex-advisor": {
+      "source": "convex/agent-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/convex/agent-skills.git",
+      "commit": "b32286cad1672916953ece2692535f72013f55d2",
+      "skillPath": "skills/convex-advisor/SKILL.md",
+      "skillFolderHash": "a17eacce6ea3aa781e2e5c9ce555441bdbe89b09",
+      "installedAt": "2026-11-20T18:10:35.609Z",
+      "updatedAt": "2026-11-20T18:10:35.609Z"
+    },
+    "convex-add": {
+      "source": "convex/agent-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/convex/agent-skills.git",
+      "commit": "b32286cad1672916953ece2692535f72013f55d2",
+      "skillPath": "skills/convex-add/SKILL.md",
+      "skillFolderHash": "e8022e67d1d5f55d3937cdeba648895ffd93c731",
+      "installedAt": "2026-11-20T18:10:35.609Z",
+      "updatedAt": "2026-11-20T18:10:35.609Z"
+    }
+  },
+  "dismissed": {
+    "findSkillsPrompt": true
+  },
+  "lastSelectedAgents": [
+    "amp",
+    "cline",
+    "codex",
+    "cursor",
+    "droid",
+    "gemini-cli",
+    "github-copilot",
+    "kilo",
+    "kimi-code-cli",
+    "opencode",
+    "pi",
+    "warp",
+    "zed",
+    "openclaw",
+    "devin",
+    "claude-code"
+  ]
+}

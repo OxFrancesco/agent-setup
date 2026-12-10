@@ -1,0 +1,4 @@
+interface:
+  display_name: "Code Semplififer"
+  short_description: "Simplify code while preserving behavior"
+  default_prompt: "Refine recently modified code for clarity, consistency, and maintainability without changing functionality."

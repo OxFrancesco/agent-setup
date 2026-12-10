@@ -1,0 +1,4 @@
+interface:
+  display_name: "Reapply BuddyDock Icons"
+  short_description: "Restore the saved macOS Dock icon pack"
+  default_prompt: "Use $buddydock-reapply to reapply my saved BuddyDock icons."
