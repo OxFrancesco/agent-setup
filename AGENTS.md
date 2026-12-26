@@ -34,7 +34,7 @@ For example, when we need to work with the Flue agent framework, use codeview an
 Don't write useless tests, smoke tests or unit tests, always prefer e2e tests with screenshots and recordings!
 
 ## UI AND DESIGN
-Always refer to ~[oddofrancesco.com/design](https://oddofrancesco.com/design)~ guidelines if I’m asking you to use MY design Language!
+Always load the /design-system skill if I’m asking you to use MY design Language!
 Always use the /frontend skill and the /animation skill when and where needed for deisgn! And /deslop EVERYTIME you need to write both to me and as a copy for a website/app/everythign else!
 
 NEVER add decorative slogans, eyebrow copy, promotional hero sections, fake live/status indicators, ornamental badges or logo suffixes, or technology/engine banners unless I explicitly request them. Keep product screens focused on the actual task and useful controls.
