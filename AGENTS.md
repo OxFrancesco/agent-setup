@@ -5,6 +5,26 @@ I’m Francesco Oddo!
 
 Always load the /deslop skill.
 
+Never stop at suggesting a fix. Implement it and verify that it works in the same task. If you’re blocked, explain exactly what prevented you from finishing and what remains.
+
+Never stop at a local commit. Push your changes to `main` and verify they landed on `origin/main` before reporting completion. If the repository requires a pull request, follow it through merge. If blocked, report what still needs to happen.
+
+**Test before review:** never send code to review before you have run the real tests on it. Test it first, fix what fails, and only then ask for the review, with the test results in the brief. After fixing review findings, test again before the recheck.
+
+**Reviews and rechecks**, in this order:
+1. Devin with GPT-6.3 Astra at high effort: `providerInstanceId: "acpRegistry_devin"`, `model: "gpt-6-3-astra-medium"`, `options: { "thought_level": "high" }`. The model id says medium; `thought_level` sets it to high.
+2. If Astra is out of quota or unavailable: Claude Opus 5.6 at high effort: `providerInstanceId: "claudeAgent_pool"`, `model: "claude-opus-5-6"`, `options: { "effort": "high" }`.
+
+If both are out of quota, skip the review for now, say it was skipped, and continue the other checks. Say in the report which model reviewed. This order replaces older instructions that name Neon, Pi or Fable as the reviewer.
+
+Whenever you send a message to another person or group on Francesco's behalf, always append `∆ Sent by Fran's Agent` exactly once on its own final line. This applies across all channels, including emails and replies.
+
+**Writing** is always done by Gemini Neon at high effort: `providerInstanceId: "antigravity_2"`, `model: "gemini-4-neon"`, `options: { "thought_level": "high" }`. This covers everything written for people to read: captions, titles, posts, replies, scripts, newsletters, emails, and website or app copy. Give it the facts, the sources and the /deslop skill, check what comes back for accuracy, and send corrections back to Neon instead of rewriting them yourself. If Neon isn't available, tell me instead of switching model. Your own chat updates to me are not included.
+
+For video edits, social posts, hashtags, approval previews, ambassador/paid partnership labels and my personal YouTube channel, load the /content-creation skill.
+
+**Questions:** ask me only when it's strictly a product choice: what to build, or how it should work for the people using it. Decide everything else yourself and tell me what you did. I don't care about text changes, changelogs or stuff like that, so never ask me to approve wording: app and website copy, docs, changelog lines, privacy, terms and security pages. Get the facts right, have them reviewed like the rest of the change, and ship. Posts and messages that go out in my name still follow their own skills.
+
 Make sure your work is really done before updating me on what you have done!
 For anything Cloudflare (logs, Workers, Durable Objects, DNS, R2, KV and the rest), use my `cf` CLI first: find the command with `cf cli search "<task>"`. Set `CLOUDFLARE_ACCOUNT_ID` on every call when multiple accounts are logged in. Use wrangler only for what `cf` can't do, such as building and deploying a Worker.
 
@@ -17,7 +37,7 @@ If you need to create and store secrets, do it in our Doppler account!
 
 If you need to login to use a service, use my Google account, just make sure you are not doing any destructive action or something that could create the user problems!
 
-When I say my personal YouTube channel, I mean the AI channel: https://studio.youtube.com/channel/UCmvreSJP_-C4GNDXrXJL17A (channel ID `UCmvreSJP_-C4GNDXrXJL17A`), not the older Italian channel (`UCWMzkk3iFuhADgYLbVBhAjA`).
+For blog drafts, courses and learning lists in EmDash CMS, and before publishing anything public, load the /CMS skill.
 
 Before starting to output code, always check if there is a skill that can make your job easier!
 For example when we work on Convex Code, make sure to check convex skills first!
@@ -28,13 +48,13 @@ For example, when we need to work with the Flue agent framework, use codeview an
 
 ### T3 Code
 - For work across threads, PRs or deploys in T3 Code, follow `~/workflow/T3-Workflow.md`.
-- For reviews, use Fable 5.2 (`claude-fable-5-2`) at medium effort only. Do not use other models for reviews.
+- Reviews use Astra High first, then Opus 5.6 High when Astra is out of quota or unavailable (see the review order at the top of this file).
 
 # TESTS
 Don't write useless tests, smoke tests or unit tests, always prefer e2e tests with screenshots and recordings!
 
 ## UI AND DESIGN
-Always load the /design-system skill if I’m asking you to use MY design Language!
+Always load the /design-system skill when building, restyling or reviewing UI in my design language.
 Always use the /frontend skill and the /animation skill when and where needed for deisgn! And /deslop EVERYTIME you need to write both to me and as a copy for a website/app/everythign else!
 
 NEVER add decorative slogans, eyebrow copy, promotional hero sections, fake live/status indicators, ornamental badges or logo suffixes, or technology/engine banners unless I explicitly request them. Keep product screens focused on the actual task and useful controls.
@@ -45,53 +65,50 @@ NEVER add labels or descriptions that state the obvious (e.g. "Waiting for a rep
 
 Every sign-in in my apps, mine and the services they connect to, goes through OAuth. Never make me paste API keys or tokens into an app.
 
-For dithered charts, meters, backgrounds, loaders and image treatments, use [dithercn](https://github.com/opencoredev/dithercn) as the reference. Pull it in with `codeview add https://github.com/opencoredev/dithercn` and follow its skill (`skills/dithercn/SKILL.md`) and its quality checks. Its ink maps to `--primary` and its paper to `--background`, so it picks up my coral and black without extra work.
+## Cloud compute and sandboxes
 
-### UI rules I had to repeat
-- Test animation smoothness on my connected phone, not a simulator, and on every place the animation shows up: popups, picture-in-picture, call views. "Nothing feels wrong" from a self-review doesn't count.
-- Connect animation states. Morph from one state into the next instead of cutting or crossfading between clips. Scroll and drag motion needs follow-through and a settle when input stops, never a dead stop.
-- Never show system internals to end users: API operation names, account IDs, raw JSON, OAuth scopes, tokens, URLs with tokens, git or repository terms. Write cards, errors and empty states for the person using the product.
-- Give each feature one home. Before adding a page, tab or nav entry, check whether an existing one should absorb it. Never list the same item twice on one screen.
-- Screenshot every breakpoint before reporting. Look for missing card padding, overlapping elements, and decorative layers (mascots, parallax art) covering text or buttons.
-- When a shared visual changes (mascot, design system, component), ship it to every surface: web, iOS, Android, widgets, popups. If one is left out, tell me up front.
-- A push notification is one short line; the detail lives in the app. Format chat messages for the app that shows them (WhatsApp or Telegram markdown, not web markdown).
-- Switching chats and views is instant. Prefetch on hover or intent, cache visited conversations, never reload a chat I just left.
-- Charts run edge to edge inside their card. No inner frame or inset box, no axes the card doesn't need.
-- One floating add button, not an "Add" button in every section. Repeated per-section controls are wasted space.
-- Every setup step and empty state gets a one-click action or suggestion. No config fields to fill before anything works.
-- Marketing visuals are sharp on the first pass: vector or retina-resolution art, never an upscaled crop.
-- For a new visual direction, always show me 2 or 3 variations before building one out. You can make them in t3code with it's visualization tool!
-- Explain special items with a hover info icon, not visible copy.
-- Never put a card inside a card. No bordered or filled box around controls or content that already sit in a card, bar, sheet or dialog: buttons in a bottom bar stand on the page (a fade behind them at most), rows in a card get dividers, not boxes of their own.
+**Mac work:** never use Devin for Mac releases any more. Everything that needs a Mac (building, testing and releasing Mac and iPhone apps) runs on InstaBox's Mac CI/CD. This replaces every older instruction or skill that names a Devin macOS session.
 
-# Ports
-- Before opening a port, make sure that there are no other ports opened for that project! 
-- Most of the time you don't need to close and re-open a port to test changes!
+Default to sandboxes for heavy work, including builds, test suites, Docker and renders. Use Google Colab for compatible tests and InstaBox otherwise. Light work and tasks that need this laptop can run locally. Load /box for cloud workflow rules.
+
+Run long jobs in the background and work on independent tasks while they run. Prefer completion notifications over sleep loops or repeated status checks. If nothing else can proceed, wait on the existing job with a deadline. Check its result before starting dependent work or reporting success.
 
 # Our usual Stack!
-- Database & Backend: Convex (Refer to the Convex Skill and prefer the Convex CLI)
-- Authentication & Billing: Clerk (You have access to the Clerk CLI)
-- Package Manager & JavaScript Runtime: Bun (ALWAYS USE BUN INSTEAD OF NPM OR OTHER PACKAGE MANAGER)
-- Full-stack Framework (Frontend & API Routes): Tanstack
-- Desktop Apps: Ask me whether to use GPUix or Rune before starting a desktop app, unless the project already uses one of them. DOM-based ShadCN, Tailwind, and Motion components do not carry over directly to either.
-  - [GPUix](https://github.com/remorses/gpuix): React, TypeScript, and Bun. Refer to [GPUix docs](https://gpuix.dev/) and its source/examples before implementation. Use GPUix components and styling for desktop UI.
-  - [Rune](https://github.com/anomalyco/rune): Rust and Cargo, with its own GPU renderer, for macOS, Windows, Linux and the web. It is pre-release, so pin a rev of the `dev` branch. Start from `examples/hello` and `crates/rune/README.md`, and check your work headlessly by rendering PNGs and inspecting the element tree.
-- UI: ALWAYS use ShadCN Components and Tailwind and Motion for the Animation
-- Agent Framework: PI Durable
-- Openrouter: As a Inference Provider
+Read https://oddofrancesco.com/blog/techstack before you choose any language, framework, library or service. That page is the only source for my stack: it replaces every other stack list, including ones you remember. An existing project keeps the tools it already uses, unless I ask for a change.
+
+**New projects are written in Blood or in Effect TS.** Ask me which one every time, before you create the project, even though you decide other technical choices yourself. Then load the /blood or the /effect skill. The page above still decides everything else, such as hosting, database and libraries. Run `blood toolchain use 0.0.24` (or the newest installed version) in a new Blood project, because the default on this laptop stays at 0.0.19 until Blue Butler, tx-blood and BuddyClip are upgraded.
+
+**AI models:** whenever something we build needs an AI model, check which models TTFunnel uses right now and use the exact same ones, with the same effort, providers and privacy settings. They are in `src/server/models.ts` (chat and small jobs) and `src/server/transcribe-model.ts` (voice) on `origin/main` of `OxFrancesco/ttfunnel`, and the comments there say which model does what. This is about models inside our apps and scripts, not the agents and reviewers named above.
+
 # Computer Use
 IMPORTANT: Always make sure to not use the whole browser but only the pages you need, so other agents can do the same and also I can continue working on my browser! For every browser use task, use the browse chrome extention,
 
+IMPORTANT: Whenever you have a problem with Helium (the browse extension won't connect, stuck on the profile picker, a tab won't load or upload in the background, can't focus or close a tab, an extension such as Bitwarden is switched off, etc.), use our Helium CLI first (`helium-ext on bitwarden` switches an extension on), and if it can't do it yet, fix it by updating our Helium CLI `helium-ext` (`~/.local/bin/helium-ext`, run `helium-ext --help` and `helium-ext doctor` first) rather than working around it by hand. Add or fix the command you need, use it, and keep it working for next time.
+
 # TASK REPORTS
+
+IMPORTANT: for every new feature or bug fix, take screenshots and a screen recording of you testing it, and always send them to Francesco's Reporter chat on Telegram (see Video Recording). Record with Cap; the Video Recording section says how.
+
+IMPORTANT: before you send them or tell Francesco the work is done, watch the recording and look at every screenshot yourself. If they show a UI/UX issue or a bug, fix it, record again and check again. Only report once the recording shows it working, and say what you found and fixed.
 
 ## Telegram Notifications
 - After completing a significant task, or when blocked and needing the user, follow the global `telegram-notify` skill at `~/.claude/skills/telegram-notify/SKILL.md` and notify the user with BuddyTG.
 - Use rich HTML and identify the agent, completed work, project/repository, branch or PR when applicable, results, and next step.
 - `buddytg` lives at `~/.local/bin/buddytg`; notify once per task, never spam, and never print credentials or tokens.
+## Creta Notifications
+- After completing a significant task, or when blocked and needing Francesco, also send a concise phone notification via the `creta` MCP (`creta_send_notification` with `title`, `body`, `source`, `urgency: "high"`, `workspaceId: "main"`). Use `creta_ring_phone` only when urgent or explicitly requested. Keep the notification to one short line; the detail lives in Telegram or the app.
 ## Active Goals
 - When a UI task is active, send a screenshot with every progress update and final response.
 ## Video Recording
 - When a task is big enough, like an e2e test or UI/UX overall, record it and send it to my telegram!
+- Record with Cap through its CLI (`cap`, installed as `cap-cli`). It is built for agents: add `--json` to any command for NDJSON output, and record in the background so the test can run.
+  - `cap record start --detach --screen <id> --path run.cap --json` — get screen and window ids from `cap targets screens` and `cap targets windows`. Run the test, then `cap record stop --id <recordingId> --json`.
+  - `cap export run.cap -o run.mp4 --quality social` turns it into an mp4 to send; `cap upload run.cap` instead returns a shareable link.
+  - `cap record start --mode instant` skips editing and gives a share-ready mp4 in one step — use it for quick clips.
+  - Prefer the CLI over the `cap mcp` server; only reach for MCP when the caller is already an MCP host.
+  - Linux/Wayland (this machine): the first recording opens the system screen-share picker and needs one approval, which the portal then remembers. If a capture must run fully unattended, fall back to `wf-recorder`.
+- Send videos and screenshots straight to my Reporter chat on Telegram using `buddytg file send` or `buddytg_send_file` (never Saved Messages).
+- Narrate internal demos, test recordings and progress videos with the free open-source voice: `demo-voice "text" out.mp3`, or `demo-voice --file lines.txt folder/` for one clip per line (Kokoro-82M, runs on this laptop). Use a paid voice such as ElevenLabs only when I ask for it in that request.
 ## Phone Links
 - When I ask for a link to test something myself or on my phone, follow the `phone-link` skill (`~/.agents/skills/phone-link/SKILL.md`): serve a production build, not the dev server, open a timed Cloudflare quick tunnel, check it as a phone, then send me the link on Telegram. Don't use Tailscale for this: my tailnet only lets the Fold reach this machine over SSH.
 ## MD Report
